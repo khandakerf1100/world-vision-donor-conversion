@@ -74,8 +74,5 @@ Among repeat donors (3+ gifts, no ongoing commitment), **56% had received one co
 Python (pandas, scikit-learn, XGBoost) · Power BI · Power Query · RapidMiner · Excel · PowerPoint
 
 ## Photos
-![Working through the analysis with my team](images/team-working-session.jpg)
-*Working through the analysis with my team during a capstone session*
-
 ![Presenting to the client](images/presenting-to-client.jpg)
 *Presenting our final recommendations to World Vision*
