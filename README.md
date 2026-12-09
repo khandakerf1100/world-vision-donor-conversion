@@ -5,7 +5,11 @@
 **Deakin MIS779 Decision Analytics industry capstone · Jul to Sep 2026 · Data Analyst in a team of 5**
 **Client:** World Vision Australia, Analytics, Insights & Marketing Technology team
 
-> 🔒 **My Deakin capstone work for World Vision Australia. This is not an official World Vision page.** The project was done under a non-disclosure agreement. This page shares the problem, my role, the approach and **aggregate results only**. No supporter-level data, code, slides or client files are included. The World Vision name and logo belong to World Vision.
+> **My Deakin capstone work for World Vision Australia. This is not an official World Vision page.** The World Vision name and logo belong to World Vision.
+
+> [!IMPORTANT]
+> 🔒 **Non-disclosure agreement**
+> This project was completed under a non-disclosure agreement with World Vision Australia. Only aggregate results are shown; no supporter-level data, code or client materials are published.
 
 **In one line:** we turned an open brief ("convert more one-off donors into ongoing supporters") into a **daily ranked call list**. Calling the top 10% of that list reached **40.64% of the supporters who went on to convert**, about **4x better than calling at random**.
 
@@ -69,4 +73,9 @@ Among repeat donors (3+ gifts, no ongoing commitment), **56% had received one co
 ## Tools
 Python (pandas, scikit-learn, XGBoost) · Power BI · Power Query · RapidMiner · Excel · PowerPoint
 
+## Photos
+![Working through the analysis with my team](images/team-working-session.jpg)
+*Working through the analysis with my team during a capstone session*
+
 ![Presenting to the client](images/presenting-to-client.jpg)
+*Presenting our final recommendations to World Vision*
